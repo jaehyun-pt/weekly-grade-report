@@ -1,5 +1,149 @@
 window.ROSTER = [
   {
+    "dept": "주말팀",
+    "name": "김건우",
+    "grade": "중2",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "유지원"
+  },
+  {
+    "dept": "주말팀",
+    "name": "이은찬",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "유지원"
+  },
+  {
+    "dept": "주말팀",
+    "name": "정보경",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "유지원"
+  },
+  {
+    "dept": "주말팀",
+    "name": "이주연",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "유지원"
+  },
+  {
+    "dept": "주말팀",
+    "name": "서소민",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "유지원"
+  },
+  {
+    "dept": "주말팀",
+    "name": "김동준",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "유지원"
+  },
+  {
+    "dept": "주말팀",
+    "name": "이윤서",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "권도연B"
+  },
+  {
+    "dept": "주말팀",
+    "name": "류윤지",
+    "grade": "중2",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "권도연B"
+  },
+  {
+    "dept": "주말팀",
+    "name": "이소민",
+    "grade": "중2",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "권도연B"
+  },
+  {
+    "dept": "주말팀",
+    "name": "박호산",
+    "grade": "초6",
+    "curri": "중1-1",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "김아현"
+  },
+  {
+    "dept": "주말팀",
+    "name": "정태현",
+    "grade": "중1",
+    "curri": "중1-2",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "김아현"
+  },
+  {
+    "dept": "주말팀",
+    "name": "박자령",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "김아현"
+  },
+  {
+    "dept": "주말팀",
+    "name": "송지우",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "최승원B"
+  },
+  {
+    "dept": "주말팀",
+    "name": "강서준",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "최승원B"
+  },
+  {
+    "dept": "주말팀",
+    "name": "장우혁",
+    "grade": "중3",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "최승원B"
+  },
+  {
+    "dept": "주말팀",
+    "name": "이준호",
+    "grade": "고2",
+    "curri": "",
+    "start": "2026-12-05",
+    "ended": false,
+    "teacher": "최승원B"
+  },
+  {
     "dept": "B2B사업팀",
     "name": "진정우",
     "grade": "고2",
@@ -15,7 +159,7 @@ window.ROSTER = [
     "curri": "",
     "start": "2026-12-01",
     "ended": false,
-    "teacher": "박소희"
+    "teacher": "서주연"
   },
   {
     "dept": "초등팀",
@@ -129,7 +273,7 @@ window.ROSTER = [
     "dept": "고등1A팀",
     "name": "한태희",
     "grade": "중3",
-    "curri": "",
+    "curri": "공통수학1",
     "start": "2026-11-30",
     "ended": false,
     "teacher": "이현정C"
@@ -196,177 +340,6 @@ window.ROSTER = [
     "start": "2026-11-30",
     "ended": false,
     "teacher": "조은준"
-  },
-  {
-    "dept": "주말팀",
-    "name": "장한나",
-    "grade": "중2",
-    "curri": "중2-2",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김아현"
-  },
-  {
-    "dept": "주말팀",
-    "name": "이영원",
-    "grade": "중2",
-    "curri": "중2-2",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김아현"
-  },
-  {
-    "dept": "주말팀",
-    "name": "최준혁",
-    "grade": "중3",
-    "curri": "공통수학1",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김아현"
-  },
-  {
-    "dept": "주말팀",
-    "name": "민세희",
-    "grade": "중3",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "이준기",
-    "grade": "중3",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "곽건우",
-    "grade": "중3",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "박소민",
-    "grade": "고2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "박소민",
-    "grade": "고2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "홍예은",
-    "grade": "고1",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "강시우",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "유준휘",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "임서하",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김한나B"
-  },
-  {
-    "dept": "주말팀",
-    "name": "임주한",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "조예린"
-  },
-  {
-    "dept": "주말팀",
-    "name": "김도진",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "조예린"
-  },
-  {
-    "dept": "주말팀",
-    "name": "김리원",
-    "grade": "고2",
-    "curri": "미적분2",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김아현"
-  },
-  {
-    "dept": "주말팀",
-    "name": "오연우",
-    "grade": "고1",
-    "curri": "공통수학2",
-    "start": "2026-11-28",
-    "ended": false,
-    "teacher": "김아현"
-  },
-  {
-    "dept": "고등1A팀",
-    "name": "최윤서",
-    "grade": "중3",
-    "curri": "",
-    "start": "2026-11-24",
-    "ended": false,
-    "teacher": "이현정C"
-  },
-  {
-    "dept": "중등3A팀",
-    "name": "홍성우",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-24",
-    "ended": false,
-    "teacher": "전다운"
-  },
-  {
-    "dept": "고등1A팀",
-    "name": "곽민서",
-    "grade": "중2",
-    "curri": "",
-    "start": "2026-11-24",
-    "ended": false,
-    "teacher": "김영민"
   },
   {
     "dept": "초등팀",
